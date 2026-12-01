@@ -214,7 +214,7 @@ const timeline = [
   { period: 'Nov 1, 2026', event: 'Application Start', detail: '', multiDay: false, dotColor: '#DCA524' },
   { period: 'Nov 11, 2026', event: 'Opening / Coliving', detail: 'Unconference & Coliving begins', multiDay: false, dotColor: '#C8366B', link: { href: 'https://4seas.xyz/coliving', label: 'Coliving details' } },
   { period: 'Nov 14 – 15, 2026', event: 'Nomad Market Ⅰ', detail: '4Seas Nimman', multiDay: true, dotColor: '#7632C8', gradient: 'linear-gradient(180deg,#7632C8,#C8366B)', link: { href: '/nomad-market', label: 'Nomad Market' } },
-  { period: 'Dec 18 – 19, 2026', event: 'Nomad Market Ⅱ', detail: '4Seas Nimman', multiDay: true, dotColor: '#C8366B', gradient: 'linear-gradient(180deg,#C8366B,#7632C8)', link: { href: '/nomad-market', label: 'Nomad Market' } },
+  { period: 'Dec 16, 2026', event: 'Nomad Market Ⅱ', detail: '4Seas Nimman', multiDay: false, dotColor: '#C8366B', link: { href: '/nomad-market', label: 'Nomad Market' } },
   { period: 'Dec 26 – 27, 2026', event: 'Hackathon', detail: '$10,000+ prize pool', multiDay: true, dotColor: '#F0A030', gradient: 'linear-gradient(180deg,#F0A030,#C8366B)', link: { href: 'https://chiangmai.devfolio.co/overview', label: 'Hackathon on Devfolio' } },
   { period: 'Dec 27, 2026', event: 'CROPS Summit', detail: 'Chiang Mai, Thailand', multiDay: false, dotColor: '#DCA524' },
 ]

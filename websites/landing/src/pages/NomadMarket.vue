@@ -35,7 +35,7 @@ const cohosts = [
 
 const dates = [
   { label: 'Market Ⅰ', date: 'Nov 14–15', bg: '#38AEFF' },
-  { label: 'Market Ⅱ', date: 'Dec 18–19', bg: '#FF66AA' },
+  { label: 'Market Ⅱ', date: 'Dec 16', bg: '#FF66AA' },
 ]
 
 const zones = [
@@ -123,7 +123,7 @@ const program = [
             Where nomads<br />meet locals.
           </h1>
           <p class="text-base md:text-lg text-[#0d0918] max-w-md leading-relaxed mb-7">
-            A weekend market at 4Seas Nimman for builders, digital nomads, local creators and independent brands.
+            A market at 4Seas Nimman for builders, digital nomads, local creators and independent brands.
           </p>
 
           <div class="flex flex-wrap gap-3 mb-7">
@@ -211,7 +211,7 @@ const program = [
     <section class="py-16 md:py-24 px-6">
       <div class="max-w-6xl mx-auto">
         <div class="text-center mb-12">
-          <p class="text-xs font-bold tracking-[0.22em] uppercase mb-2 text-[#0d0918]/55">~30 vendors · 2 days</p>
+          <p class="text-xs font-bold tracking-[0.22em] uppercase mb-2 text-[#0d0918]/55">~30 vendors per market</p>
           <h2 class="nm-display text-3xl md:text-5xl">What's at the market</h2>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">

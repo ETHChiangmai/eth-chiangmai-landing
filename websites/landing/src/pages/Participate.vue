@@ -44,7 +44,7 @@ const cards = [
     icon: 'fa-solid fa-store',
     label: 'Nomad Market Exhibitor',
     tagline: 'Show what you make',
-    desc: 'Set up a booth at the Nomad Market. Showcase your project, products, art, or merchandise to hundreds of Ethereum community members across two market days.',
+    desc: 'Set up a booth at the Nomad Market. Showcase your project, products, art, or merchandise to hundreds of Ethereum community members at the market.',
     cta: 'Apply for a Booth',
     to: 'https://forms.gle/evb2uTTMbcAPEWrv7',
     disabled: false,

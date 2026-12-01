@@ -438,7 +438,7 @@ const emergency = [
           <RouterLink to="/nomad-market" class="feature feature--link block">
             <i class="fa-solid fa-store text-[#C9661A] text-xl"></i>
             <h3 class="h3 mt-3">Nomad Market</h3>
-            <p class="body">Two weekends of makers, food, music and builders.</p>
+            <p class="body">Two markets of makers, food, music and builders.</p>
           </RouterLink>
           <RouterLink to="/participate" class="feature feature--link block">
             <i class="fa-solid fa-hand-sparkles text-[#C8366B] text-xl"></i>
