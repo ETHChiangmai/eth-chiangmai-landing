@@ -241,7 +241,7 @@ const speakers = [
   { name: 'Cha', role: 'Chiang Mai Original', tag: '', img: ImgSpeakerCha },
   { name: 'Debby', role: 'Xenoria City', tag: '', img: ImgSpeakerDebby },
   { name: 'John', role: 'Alt Coliving', tag: '', img: ImgSpeakerJohn },
-  { name: 'Akand Sitra', role: 'Lead, Business Solutions, Hypernative', tag: '', img: ImgSpeakerAkand },
+  { name: 'Akand Sitra', role: 'Hypernative', tag: '', img: ImgSpeakerAkand },
   { name: 'TBA', role: 'Speaker', tag: 'Soon', img: '' },
 ]
 
