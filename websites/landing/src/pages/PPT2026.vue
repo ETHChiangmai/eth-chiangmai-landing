@@ -82,6 +82,7 @@ import ImgSpeakerAunya from '@/assets/speakers/speaker-aunya.jpg'
 import ImgSpeakerCha from '@/assets/speakers/speaker-cha.jpg'
 import ImgSpeakerDebby from '@/assets/speakers/speaker-debby.jpg'
 import ImgSpeakerJohn from '@/assets/speakers/speaker-john.jpg'
+import ImgSpeakerAkand from '@/assets/speakers/speaker-akand-sitra.jpg'
 import ImgLookbackVitalik from '@/assets/lookback-2025/01-vitalik.jpg'
 import ImgLookbackVitalikCowork from '@/assets/lookback-2025/02-vitalik-cowork.jpg'
 import ImgLookbackCommunity from '@/assets/lookback-2025/03-community-session.jpg'
@@ -240,6 +241,7 @@ const speakers = [
   { name: 'Cha', role: 'Chiang Mai Original', tag: '', img: ImgSpeakerCha },
   { name: 'Debby', role: 'Xenoria City', tag: '', img: ImgSpeakerDebby },
   { name: 'John', role: 'Alt Coliving', tag: '', img: ImgSpeakerJohn },
+  { name: 'Akand Sitra', role: 'Lead, Business Solutions, Hypernative', tag: '', img: ImgSpeakerAkand },
   { name: 'TBA', role: 'Speaker', tag: 'Soon', img: '' },
 ]
 
