@@ -83,6 +83,7 @@ import ImgSpeakerCha from '@/assets/speakers/speaker-cha.jpg'
 import ImgSpeakerDebby from '@/assets/speakers/speaker-debby.jpg'
 import ImgSpeakerJohn from '@/assets/speakers/speaker-john.jpg'
 import ImgSpeakerAkand from '@/assets/speakers/speaker-akand-sitra.jpg'
+import ImgSpeakerPradya from '@/assets/speakers/speaker-pradya.jpg'
 import ImgLookbackVitalik from '@/assets/lookback-2025/01-vitalik.jpg'
 import ImgLookbackVitalikCowork from '@/assets/lookback-2025/02-vitalik-cowork.jpg'
 import ImgLookbackCommunity from '@/assets/lookback-2025/03-community-session.jpg'
@@ -227,6 +228,7 @@ const speakers = [
   { name: 'Andrej', role: 'Organizational Designer at Sanctuary', tag: '', img: ImgSpeakerAndrej },
   { name: 'Clément Lesaege', role: 'Co-Founder and CTO, Kleros', tag: '', img: ImgSpeakerClement },
   { name: 'Koss', role: 'ETHSwarm', tag: '', img: ImgSpeakerKoss },
+  { name: 'Pradya Komanee', role: 'depa', tag: '', img: ImgSpeakerPradya },
   { name: 'Jason Ryer', role: 'Zen Strength', tag: '', img: ImgSpeakerJasonRyer },
   { name: 'Ray Ng', role: 'Alt Tab Capital', tag: '', img: ImgSpeakerRayNg },
   { name: 'Nathan', role: 'Psychotherapist', tag: '', img: ImgSpeakerNathan },
