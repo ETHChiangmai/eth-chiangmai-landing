@@ -228,6 +228,7 @@ const speakers = [
   { name: 'Andrej', role: 'Organizational Designer at Sanctuary', tag: '', img: ImgSpeakerAndrej },
   { name: 'Clément Lesaege', role: 'Co-Founder and CTO, Kleros', tag: '', img: ImgSpeakerClement },
   { name: 'Koss', role: 'ETHSwarm', tag: '', img: ImgSpeakerKoss },
+  { name: 'Pradya Komanee', role: 'depa', tag: '', img: ImgSpeakerPradya },
   { name: 'Jason Ryer', role: 'Zen Strength', tag: '', img: ImgSpeakerJasonRyer },
   { name: 'Ray Ng', role: 'Alt Tab Capital', tag: '', img: ImgSpeakerRayNg },
   { name: 'Nathan', role: 'Psychotherapist', tag: '', img: ImgSpeakerNathan },
@@ -243,7 +244,6 @@ const speakers = [
   { name: 'Debby', role: 'Xenoria City', tag: '', img: ImgSpeakerDebby },
   { name: 'John', role: 'Alt Coliving', tag: '', img: ImgSpeakerJohn },
   { name: 'Akand Sitra', role: 'Hypernative', tag: '', img: ImgSpeakerAkand },
-  { name: 'Pradya Komanee', role: 'depa', tag: '', img: ImgSpeakerPradya },
   { name: 'TBA', role: 'Speaker', tag: 'Soon', img: '' },
 ]
 
