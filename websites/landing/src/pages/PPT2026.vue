@@ -31,6 +31,7 @@ import LogoZucityJapan from '@/assets/partners/zucity-japan.png'
 import LogoZuitz from '@/assets/partners/zuitzerland.png'
 import LogoGCC from '@/assets/partners/gcc.png'
 import Logo4Seas from '@/assets/partners/4seas.png'
+import LogoMajorEmblem from '@/assets/partners/major-sponsor-emblem.png'
 import LogoPeer from '@/assets/partners/peer.png'
 import LogoSNZ from '@/assets/partners/snz.svg'
 import LogoNear from '@/assets/partners/near.png'
@@ -277,6 +278,7 @@ const whyItems = [
 
 const majorPartners: Array<{ name: string; logo: string; url?: string; scale?: number }> = [
   { name: '4Seas', logo: Logo4Seas, url: 'https://4seas.xyz' },
+  { name: 'Major Sponsor', logo: LogoMajorEmblem, scale: 0.8 },
   { name: 'GCC', logo: LogoGCC, url: 'https://gccofficial.org', scale: 0.75 },
   { name: 'ETH TAO', logo: LogoEthTao },
 ]
@@ -863,7 +865,7 @@ onUnmounted(() => {
           <p class="text-xs font-bold tracking-[0.22em] uppercase mb-3 gradient-text-cool inline-block">✦ Supported By</p>
           <h2 class="font-display text-4xl md:text-5xl text-[#0d0918]">Major Sponsors</h2>
         </div>
-        <div class="grid grid-cols-3 gap-4">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
           <a v-for="p in majorPartners" :key="p.name"
             :href="p.url"
             target="_blank"
@@ -891,7 +893,7 @@ onUnmounted(() => {
               :href="paymentPartner.url"
               target="_blank"
               rel="noopener noreferrer"
-              class="w-[calc((200%-1rem)/3)] aspect-[4/3] overflow-hidden rounded-2xl flex items-center justify-center transition-all hover:scale-105 border p-5 partner-tile-major cursor-pointer"
+              class="w-full md:w-[calc((100%-1rem)/2)] aspect-[4/3] overflow-hidden rounded-2xl flex items-center justify-center transition-all hover:scale-105 border p-5 partner-tile-major cursor-pointer"
               :title="paymentPartner.name">
               <img :src="paymentPartner.logo" :alt="paymentPartner.name" class="w-full h-full object-contain" />
             </a>
@@ -906,7 +908,7 @@ onUnmounted(() => {
                 :href="p.url"
                 :target="p.url ? '_blank' : undefined"
                 :rel="p.url ? 'noopener noreferrer' : undefined"
-                class="w-[calc((200%-1rem)/3)] aspect-[4/3] overflow-hidden rounded-2xl flex items-center justify-center transition-all hover:scale-105 border p-5 partner-tile-major"
+                class="w-full md:w-[calc((100%-1rem)/2)] aspect-[4/3] overflow-hidden rounded-2xl flex items-center justify-center transition-all hover:scale-105 border p-5 partner-tile-major"
                 :class="p.url ? 'cursor-pointer' : ''"
                 :style="p.bg ? { background: p.bg } : undefined"
                 :title="p.name">
