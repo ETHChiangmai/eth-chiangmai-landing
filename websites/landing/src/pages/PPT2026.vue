@@ -31,7 +31,7 @@ import LogoZucityJapan from '@/assets/partners/zucity-japan.png'
 import LogoZuitz from '@/assets/partners/zuitzerland.png'
 import LogoGCC from '@/assets/partners/gcc.png'
 import Logo4Seas from '@/assets/partners/4seas.png'
-import LogoZuzalu from '@/assets/partners/zuzalu.webp'
+import LogoZuzalu from '@/assets/partners/zuzalu-emblem.png'
 import LogoPeer from '@/assets/partners/peer.png'
 import LogoSNZ from '@/assets/partners/snz.svg'
 import LogoNear from '@/assets/partners/near.png'
@@ -278,7 +278,7 @@ const whyItems = [
 
 const majorPartners: Array<{ name: string; logo: string; url?: string; scale?: number; bg?: string }> = [
   { name: '4Seas', logo: Logo4Seas, url: 'https://4seas.xyz' },
-  { name: 'Zuzalu', logo: LogoZuzalu, bg: '#027D68' },
+  { name: 'Zuzalu', logo: LogoZuzalu, scale: 0.8 },
   { name: 'GCC', logo: LogoGCC, url: 'https://gccofficial.org', scale: 0.75 },
   { name: 'ETH TAO', logo: LogoEthTao },
 ]
