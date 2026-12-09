@@ -31,7 +31,7 @@ import LogoZucityJapan from '@/assets/partners/zucity-japan.png'
 import LogoZuitz from '@/assets/partners/zuitzerland.png'
 import LogoGCC from '@/assets/partners/gcc.png'
 import Logo4Seas from '@/assets/partners/4seas.png'
-import LogoMajorEmblem from '@/assets/partners/major-sponsor-emblem.png'
+import LogoZuzalu from '@/assets/partners/zuzalu.webp'
 import LogoPeer from '@/assets/partners/peer.png'
 import LogoSNZ from '@/assets/partners/snz.svg'
 import LogoNear from '@/assets/partners/near.png'
@@ -276,9 +276,9 @@ const whyItems = [
   },
 ]
 
-const majorPartners: Array<{ name: string; logo: string; url?: string; scale?: number }> = [
+const majorPartners: Array<{ name: string; logo: string; url?: string; scale?: number; bg?: string }> = [
   { name: '4Seas', logo: Logo4Seas, url: 'https://4seas.xyz' },
-  { name: 'Major Sponsor', logo: LogoMajorEmblem, scale: 0.8 },
+  { name: 'Zuzalu', logo: LogoZuzalu, bg: '#027D68' },
   { name: 'GCC', logo: LogoGCC, url: 'https://gccofficial.org', scale: 0.75 },
   { name: 'ETH TAO', logo: LogoEthTao },
 ]
@@ -871,6 +871,7 @@ onUnmounted(() => {
             target="_blank"
             rel="noopener noreferrer"
             class="aspect-[4/3] rounded-2xl flex items-center justify-center cursor-pointer transition-all hover:scale-105 border p-5 partner-tile-major"
+            :style="p.bg ? { background: p.bg } : undefined"
             :title="p.name">
             <img
               v-if="p.logo"
