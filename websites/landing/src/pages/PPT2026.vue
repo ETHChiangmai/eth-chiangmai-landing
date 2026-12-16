@@ -53,6 +53,7 @@ import LogoUncommons from '@/assets/partners/uncommons.png'
 import LogoCoset from '@/assets/partners/coset.png'
 import LogoKokio from '@/assets/partners/kokio.png'
 import LogoFlyfi from '@/assets/partners/flyfi.svg'
+import LogoZisk from '@/assets/partners/zisk.svg'
 import IconX from '@/assets/social/social-twitter.svg'
 import IconTelegram from '@/assets/social/social-telegram.svg'
 import IconLinkedIn from '@/assets/social/social-linkedin.svg'
@@ -85,6 +86,7 @@ import ImgSpeakerDebby from '@/assets/speakers/speaker-debby.jpg'
 import ImgSpeakerJohn from '@/assets/speakers/speaker-john.jpg'
 import ImgSpeakerAkand from '@/assets/speakers/speaker-akand-sitra.jpg'
 import ImgSpeakerPradya from '@/assets/speakers/speaker-pradya.jpg'
+import ImgSpeakerAyush from '@/assets/speakers/speaker-ayush.jpg'
 import ImgLookbackVitalik from '@/assets/lookback-2025/01-vitalik.jpg'
 import ImgLookbackVitalikCowork from '@/assets/lookback-2025/02-vitalik-cowork.jpg'
 import ImgLookbackCommunity from '@/assets/lookback-2025/03-community-session.jpg'
@@ -245,6 +247,7 @@ const speakers = [
   { name: 'Debby', role: 'Xenoria City', tag: '', img: ImgSpeakerDebby },
   { name: 'John', role: 'Alt Coliving', tag: '', img: ImgSpeakerJohn },
   { name: 'Akand Sitra', role: 'Hypernative', tag: '', img: ImgSpeakerAkand },
+  { name: 'Ayush Bhadauria', role: 'ZisK', tag: '', img: ImgSpeakerAyush },
   { name: 'TBA', role: 'Speaker', tag: 'Soon', img: '' },
 ]
 
@@ -321,6 +324,7 @@ const communityPartners: Array<{ name: string; logo: string; scale?: number }> =
   { name: 'Coset', logo: LogoCoset },
   { name: 'Kokio', logo: LogoKokio },
   { name: 'Flyfi', logo: LogoFlyfi },
+  { name: 'ZisK', logo: LogoZisk },
 ]
 
 const team: Array<{
