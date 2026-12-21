@@ -55,6 +55,8 @@ import LogoKokio from '@/assets/partners/kokio.png'
 import LogoFlyfi from '@/assets/partners/flyfi.svg'
 import LogoZisk from '@/assets/partners/zisk.svg'
 import LogoN8n from '@/assets/partners/n8n.svg'
+import LogoSuby from '@/assets/partners/suby.png'
+import LogoSpiderAI from '@/assets/partners/spiderai.png'
 import IconX from '@/assets/social/social-twitter.svg'
 import IconTelegram from '@/assets/social/social-telegram.svg'
 import IconLinkedIn from '@/assets/social/social-linkedin.svg'
@@ -89,6 +91,7 @@ import ImgSpeakerAkand from '@/assets/speakers/speaker-akand-sitra.jpg'
 import ImgSpeakerPradya from '@/assets/speakers/speaker-pradya.jpg'
 import ImgSpeakerAyush from '@/assets/speakers/speaker-ayush.jpg'
 import ImgSpeakerLeoLara from '@/assets/speakers/speaker-leo-lara.jpg'
+import ImgSpeakerErwanG from '@/assets/speakers/speaker-erwan-g.jpg'
 import ImgLookbackVitalik from '@/assets/lookback-2025/01-vitalik.jpg'
 import ImgLookbackVitalikCowork from '@/assets/lookback-2025/02-vitalik-cowork.jpg'
 import ImgLookbackCommunity from '@/assets/lookback-2025/03-community-session.jpg'
@@ -251,6 +254,7 @@ const speakers = [
   { name: 'Akand Sitra', role: 'Hypernative', tag: '', img: ImgSpeakerAkand },
   { name: 'Ayush Bhadauria', role: 'ZisK', tag: '', img: ImgSpeakerAyush },
   { name: 'Leo Lara', role: 'Organizer, Invisible Garden / EthPadThai', tag: '', img: ImgSpeakerLeoLara },
+  { name: 'Erwan G', role: 'Suby', tag: '', img: ImgSpeakerErwanG },
   { name: 'TBA', role: 'Speaker', tag: 'Soon', img: '' },
 ]
 
@@ -293,6 +297,8 @@ const paymentPartner = { name: 'Peer', logo: LogoPeer, url: 'https://peer.xyz' }
 
 const supportingPartners: Array<{ name: string; logo: string; url?: string; scale?: number; bg?: string }> = [
   { name: 'Kleros', logo: LogoKleros, url: 'https://kleros.io' },
+  { name: 'Suby', logo: LogoSuby },
+  { name: 'SpiderAI', logo: LogoSpiderAI },
 ]
 
 const communityPartners: Array<{ name: string; logo: string; scale?: number }> = [
@@ -891,44 +897,46 @@ onUnmounted(() => {
           </a>
         </div>
 
-        <!-- Official Payment Sponsor + Supporting Sponsors (one row; tiles match Major Sponsors size) -->
-        <div class="grid grid-cols-2 gap-4 mt-16 mb-12">
-          <div class="flex flex-col items-center h-full">
-            <div class="text-center mb-6 flex-1 flex flex-col justify-end">
-              <p class="text-[10px] md:text-xs font-bold tracking-[0.22em] uppercase mb-3 gradient-text-cool inline-block">✦ Nomad Market Co-Host</p>
-              <h2 class="font-display text-lg md:text-3xl text-[#0d0918]">Official Payment Sponsor</h2>
-            </div>
+        <!-- Official Payment Sponsor (own row; tile matches Major Sponsors size) -->
+        <div class="mt-16">
+          <div class="text-center mb-6">
+            <p class="text-[10px] md:text-xs font-bold tracking-[0.22em] uppercase mb-3 gradient-text-cool inline-block">✦ Nomad Market Co-Host</p>
+            <h2 class="font-display text-2xl md:text-3xl text-[#0d0918]">Official Payment Sponsor</h2>
+          </div>
+          <div class="flex justify-center">
             <a
               :href="paymentPartner.url"
               target="_blank"
               rel="noopener noreferrer"
-              class="w-full md:w-[calc((100%-1rem)/2)] aspect-[4/3] overflow-hidden rounded-2xl flex items-center justify-center transition-all hover:scale-105 border p-5 partner-tile-major cursor-pointer"
+              class="w-[calc((100%-1rem)/2)] md:w-[calc((100%-3rem)/4)] aspect-[4/3] overflow-hidden rounded-2xl flex items-center justify-center transition-all hover:scale-105 border p-5 partner-tile-major cursor-pointer"
               :title="paymentPartner.name">
               <img :src="paymentPartner.logo" :alt="paymentPartner.name" class="w-full h-full object-contain" />
             </a>
           </div>
-          <div class="flex flex-col items-center h-full">
-            <div class="text-center mb-6 flex-1 flex flex-col justify-end">
-              <p class="text-[10px] md:text-xs font-bold tracking-[0.22em] uppercase mb-3 gradient-text-cool inline-block">✦ Backed By</p>
-              <h2 class="font-display text-lg md:text-3xl text-[#0d0918]">Supporting Sponsors</h2>
-            </div>
-            <div class="w-full flex flex-col items-center gap-4">
-              <component :is="p.url ? 'a' : 'div'" v-for="p in supportingPartners" :key="p.name"
-                :href="p.url"
-                :target="p.url ? '_blank' : undefined"
-                :rel="p.url ? 'noopener noreferrer' : undefined"
-                class="w-full md:w-[calc((100%-1rem)/2)] aspect-[4/3] overflow-hidden rounded-2xl flex items-center justify-center transition-all hover:scale-105 border p-5 partner-tile-major"
-                :class="p.url ? 'cursor-pointer' : ''"
-                :style="p.bg ? { background: p.bg } : undefined"
-                :title="p.name">
-                <img
-                  :src="p.logo"
-                  :alt="p.name"
-                  class="w-full h-full object-contain"
-                  :style="p.scale ? { transform: `scale(${p.scale})` } : undefined"
-                />
-              </component>
-            </div>
+        </div>
+
+        <!-- Supporting Sponsors (own row; tiles match Major Sponsors size) -->
+        <div class="mt-16 mb-12">
+          <div class="text-center mb-6">
+            <p class="text-[10px] md:text-xs font-bold tracking-[0.22em] uppercase mb-3 gradient-text-cool inline-block">✦ Backed By</p>
+            <h2 class="font-display text-2xl md:text-3xl text-[#0d0918]">Supporting Sponsors</h2>
+          </div>
+          <div class="flex flex-wrap justify-center gap-4">
+            <component :is="p.url ? 'a' : 'div'" v-for="p in supportingPartners" :key="p.name"
+              :href="p.url"
+              :target="p.url ? '_blank' : undefined"
+              :rel="p.url ? 'noopener noreferrer' : undefined"
+              class="w-[calc((100%-1rem)/2)] md:w-[calc((100%-3rem)/4)] aspect-[4/3] overflow-hidden rounded-2xl flex items-center justify-center transition-all hover:scale-105 border p-5 partner-tile-major"
+              :class="p.url ? 'cursor-pointer' : ''"
+              :style="p.bg ? { background: p.bg } : undefined"
+              :title="p.name">
+              <img
+                :src="p.logo"
+                :alt="p.name"
+                class="w-full h-full object-contain"
+                :style="p.scale ? { transform: `scale(${p.scale})` } : undefined"
+              />
+            </component>
           </div>
         </div>
 
