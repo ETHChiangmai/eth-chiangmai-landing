@@ -24,6 +24,8 @@ const topicInk: Record<Topic, string> = {
 }
 
 const tweets: { url: string; label: string; topic: Topic }[] = [
+  { url: 'https://x.com/ETHChiangmai/status/2133157295806947605', label: 'Nomad Market', topic: 'market' },
+  { url: 'https://x.com/peerxyz/status/2133237887357567276', label: 'Nomad Market · Peer', topic: 'market' },
   { url: 'https://x.com/ETHChiangmai/status/2121131485575123224', label: 'Opening Day', topic: 'opening' },
   { url: 'https://x.com/mbauwens/status/2120493999735935470', label: 'Community Voice', topic: 'voices' },
   { url: 'https://x.com/Yellow/status/2120862331613892683', label: 'On Stage', topic: 'voices' },
