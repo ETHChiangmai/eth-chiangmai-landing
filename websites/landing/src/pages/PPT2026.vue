@@ -55,6 +55,8 @@ import LogoKokio from '@/assets/partners/kokio.png'
 import LogoFlyfi from '@/assets/partners/flyfi.svg'
 import LogoZisk from '@/assets/partners/zisk.svg'
 import LogoN8n from '@/assets/partners/n8n.svg'
+import LogoSuby from '@/assets/partners/suby.png'
+import LogoSpiderAI from '@/assets/partners/spiderai.png'
 import IconX from '@/assets/social/social-twitter.svg'
 import IconTelegram from '@/assets/social/social-telegram.svg'
 import IconLinkedIn from '@/assets/social/social-linkedin.svg'
@@ -293,6 +295,8 @@ const paymentPartner = { name: 'Peer', logo: LogoPeer, url: 'https://peer.xyz' }
 
 const supportingPartners: Array<{ name: string; logo: string; url?: string; scale?: number; bg?: string }> = [
   { name: 'Kleros', logo: LogoKleros, url: 'https://kleros.io' },
+  { name: 'Suby', logo: LogoSuby },
+  { name: 'SpiderAI', logo: LogoSpiderAI, scale: 0.9 },
 ]
 
 const communityPartners: Array<{ name: string; logo: string; scale?: number }> = [
@@ -912,7 +916,7 @@ onUnmounted(() => {
               <p class="text-[10px] md:text-xs font-bold tracking-[0.22em] uppercase mb-3 gradient-text-cool inline-block">✦ Backed By</p>
               <h2 class="font-display text-lg md:text-3xl text-[#0d0918]">Supporting Sponsors</h2>
             </div>
-            <div class="w-full flex flex-col items-center gap-4">
+            <div class="w-full flex flex-col md:flex-row md:flex-wrap items-center md:justify-center gap-4">
               <component :is="p.url ? 'a' : 'div'" v-for="p in supportingPartners" :key="p.name"
                 :href="p.url"
                 :target="p.url ? '_blank' : undefined"
