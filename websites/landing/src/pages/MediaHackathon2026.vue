@@ -27,7 +27,7 @@ const prizes = [
   { name: 'Longevity', amount: '3,000' },
   { name: 'Privacy & Data Sovereignty', amount: '3,000' },
   { name: 'PayFi & RWA', amount: '3,000' },
-  { name: 'Cosmo-Localism', amount: '1,000' },
+  { name: 'Kleros', amount: '3,000' },
 ]
 
 const longevityDirections = [
@@ -42,7 +42,7 @@ const details = [
   { label: 'Dates', value: 'December 26–27, 2026' },
   { label: 'Venue', value: '4Seas Nimman, Chiang Mai' },
   { label: 'Host', value: 'ETHChiangmai' },
-  { label: 'Prizes', value: '10,000 USDT total (3,000 USDT per main track, 1,000 USDT for the localism track)' },
+  { label: 'Prizes', value: '12,000 USDT total (3,000 USDT per track, four tracks)' },
   { label: 'Teams', value: '1–4 people, free to join' },
 ]
 </script>
@@ -106,7 +106,7 @@ const details = [
       <!-- Prize pool -->
       <div class="not-prose rounded-3xl p-6 md:p-7 mb-12 border border-[#0d0918]/10" style="background: linear-gradient(120deg, #ffe8cc, #f3e2ea 55%, #e4daf7); box-shadow: 0 20px 50px -30px rgba(118,50,200,0.5)">
         <p class="text-[10px] font-bold tracking-[0.2em] uppercase text-[#c8366b]">✦ Total prize pool</p>
-        <p class="font-display text-4xl md:text-5xl mt-1">10,000 USDT</p>
+        <p class="font-display text-4xl md:text-5xl mt-1">12,000 USDT</p>
         <div class="mt-5 grid grid-cols-2 gap-2">
           <div v-for="p in prizes" :key="p.name" class="rounded-2xl bg-white/70 px-4 py-3">
             <p class="text-xs text-[#0d0918]/55 leading-snug">{{ p.name }}</p>
@@ -134,8 +134,8 @@ const details = [
       <p>Plenty of what he does is contested, but the things he keeps coming back to — sleep well, move, pay attention to recovery — cost nothing. The hard part is that anyone who wants to take this seriously is left with a handful of apps that don't talk to each other, data scattered across platforms, and nobody to help make sense of it. What the Ethereum community has built up around open source and privacy may be useful here too.</p>
       <p>Chiang Mai is moving in the same direction. In August the Chiang Mai Chamber of Commerce announced a five-year plan to make the city a global longevity and wellness destination by 2031. Building longevity products here lines up with what the city itself is doing.</p>
 
-      <h2>10,000 USDT, four tracks 🥥</h2>
-      <p>The total prize pool is 10,000 USDT: three main tracks and one localism track. AI is encouraged across all of them — AI agents, LLM applications, AI-assisted development, any stack. Each track takes on a different side of CROPS, and all of them start from everyday life.</p>
+      <h2>12,000 USDT, four tracks 🥥</h2>
+      <p>The total prize pool is 12,000 USDT across four tracks of 3,000 USDT each. AI is encouraged across all of them — AI agents, LLM applications, AI-assisted development, any stack. Each track takes on a different side of CROPS, and all of them start from everyday life.</p>
 
       <div class="not-prose grid gap-4 my-8">
         <div class="track">
@@ -155,8 +155,8 @@ const details = [
           <p>How stablecoins and onchain assets make it into daily life: payments, crypto cards, merchant checkout, cross-border remittance, real-world assets onchain, and AI agents paying and settling in stablecoins on their own (x402 and the like). For nomads and local merchants in Chiang Mai, none of this is hypothetical. How money comes in and goes out is the user's call, not a platform's — that's censorship resistance in everyday form.</p>
         </div>
         <div class="track">
-          <div class="track-head"><h3>Cosmo-Localism</h3><span>1,000 USDT · localism track</span></div>
-          <p>Products built for real users in Southeast Asia: AI that handles Thai or Vietnamese, tools for local merchants, communities and nomads. Any project in a main track can enter this one as well. Localism is something ETHChiangmai keeps coming back to: what gets built here should be useful to the people here first. CROPS only matters if it shows up in real neighborhoods, for real people.</p>
+          <div class="track-head"><h3>Kleros</h3><span>3,000 USDT · new</span></div>
+          <p>A new track, added thanks to Kleros. Track details will be revealed on hackathon day.</p>
         </div>
       </div>
 
