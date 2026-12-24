@@ -18,7 +18,7 @@ const articles = [
     to: '/media/2026/hackathon',
     kicker: 'Hackathon · Nov 25, 2026',
     title: 'ETHChiangmai & Longevity Hackathon 2026: Privacy and Localism',
-    excerpt: 'Four tracks, 10,000 USDT, Dec 26–27 at 4Seas Nimman. Bringing longevity into the hackathon, and turning CROPS into products people can actually use.',
+    excerpt: 'Four tracks, 12,000 USDT, Dec 26–27 at 4Seas Nimman. Bringing longevity into the hackathon, and turning CROPS into products people can actually use.',
   },
   {
     to: '/media/2026',
