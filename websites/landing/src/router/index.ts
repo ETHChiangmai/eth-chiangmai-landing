@@ -9,6 +9,7 @@ import Participate from '@/pages/Participate.vue'
 import SpeakerForm from '@/pages/SpeakerForm.vue'
 import SponsorForm from '@/pages/SponsorForm.vue'
 import TravelGuide from '@/pages/TravelGuide.vue'
+import VenueGuide from '@/pages/VenueGuide.vue'
 
 const router = createRouter({
   history: createWebHistory(),
@@ -24,6 +25,8 @@ const router = createRouter({
     { path: '/participate/speaker', component: SpeakerForm },
     { path: '/participate/sponsor', component: SponsorForm },
     { path: '/travel', component: TravelGuide },
+    { path: '/hackathon/venue', component: VenueGuide },
+    { path: '/venue', redirect: '/hackathon/venue' },
   ],
   scrollBehavior(to) {
     if (to.hash) {
