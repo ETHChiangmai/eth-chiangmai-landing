@@ -92,6 +92,7 @@ import ImgSpeakerPradya from '@/assets/speakers/speaker-pradya.jpg'
 import ImgSpeakerAyush from '@/assets/speakers/speaker-ayush.jpg'
 import ImgSpeakerLeoLara from '@/assets/speakers/speaker-leo-lara.jpg'
 import ImgSpeakerErwanG from '@/assets/speakers/speaker-erwan-g.jpg'
+import ImgSpeakerChunjingYu from '@/assets/speakers/speaker-chunjing-yu.jpg'
 import ImgLookbackVitalik from '@/assets/lookback-2025/01-vitalik.jpg'
 import ImgLookbackVitalikCowork from '@/assets/lookback-2025/02-vitalik-cowork.jpg'
 import ImgLookbackCommunity from '@/assets/lookback-2025/03-community-session.jpg'
@@ -255,6 +256,7 @@ const speakers = [
   { name: 'Ayush Bhadauria', role: 'ZisK', tag: '', img: ImgSpeakerAyush },
   { name: 'Leo Lara', role: 'Organizer, Invisible Garden / EthPadThai', tag: '', img: ImgSpeakerLeoLara },
   { name: 'Erwan G', role: 'Suby', tag: '', img: ImgSpeakerErwanG },
+  { name: 'Chunjing Yu (十三维)', role: 'Ponscient / XiamenQkeer Health Technology', tag: '', img: ImgSpeakerChunjingYu },
   { name: 'TBA', role: 'Speaker', tag: 'Soon', img: '' },
 ]
 
