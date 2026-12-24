@@ -210,31 +210,29 @@ onUnmounted(() => {
           <p class="font-display font-bold text-6xl md:text-7xl leading-none text-[#F5C04A]">{{ f.label }}</p>
           <h2 class="font-display text-2xl md:text-3xl pb-1">{{ f.title }}</h2>
         </div>
-        <div class="grid md:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] gap-6 items-start">
-          <a
-            :href="f.img"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="group relative block rounded-3xl bg-[#140D2E] border border-white/10 p-3 md:p-4 overflow-hidden"
-          >
-            <img :src="f.img" :alt="f.alt" class="w-full h-auto max-h-[80vh] object-contain mx-auto" loading="lazy" />
-            <span class="absolute bottom-4 right-4 inline-flex items-center gap-1.5 rounded-full bg-[#1A1238]/85 px-3 py-1.5 text-xs font-semibold text-[#FFF4E8] group-hover:bg-[#F5C04A] group-hover:text-[#1A1238] transition-colors">
-              <i class="fa-solid fa-magnifying-glass-plus"></i> Open full size
-            </span>
-          </a>
-          <div class="flex flex-col gap-4">
-            <div v-for="b in f.buildings" :key="b.name" class="rounded-3xl bg-[#2A1D57] border border-[#4E3C8C] p-5">
-              <p class="text-xs font-extrabold tracking-[0.16em] uppercase text-[#F5C04A] mb-3">{{ b.name }}</p>
-              <ul class="flex flex-col gap-3">
-                <li v-for="s in b.spots" :key="s.name" class="flex gap-3">
-                  <span class="mt-1 h-4 w-4 shrink-0 rounded-[5px] border border-[#7A64C4]" :style="{ background: s.color }" aria-hidden="true"></span>
-                  <span>
-                    <span class="block font-semibold">{{ s.name }}</span>
-                    <span v-if="s.note" class="block text-sm text-[#D6C9F0]">{{ s.note }}</span>
-                  </span>
-                </li>
-              </ul>
-            </div>
+        <a
+          :href="f.img"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group relative block rounded-3xl bg-[#140D2E] border border-white/10 p-2 md:p-4 overflow-hidden"
+        >
+          <img :src="f.img" :alt="f.alt" class="block w-full max-w-[900px] h-auto mx-auto" loading="lazy" />
+          <span class="absolute top-4 right-4 inline-flex items-center gap-1.5 rounded-full bg-[#1A1238]/85 px-3 py-1.5 text-xs font-semibold text-[#FFF4E8] group-hover:bg-[#F5C04A] group-hover:text-[#1A1238] transition-colors">
+            <i class="fa-solid fa-magnifying-glass-plus"></i> Open full size
+          </span>
+        </a>
+        <div class="mt-4 grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          <div v-for="b in f.buildings" :key="b.name" class="rounded-2xl bg-[#2A1D57] border border-[#4E3C8C] px-4 py-3">
+            <p class="text-[11px] font-extrabold tracking-[0.16em] uppercase text-[#F5C04A] mb-2">{{ b.name }}</p>
+            <ul class="flex flex-col gap-1.5">
+              <li v-for="s in b.spots" :key="s.name" class="flex gap-2 text-sm leading-snug">
+                <span class="mt-[3px] h-3 w-3 shrink-0 rounded-[3px] border border-[#7A64C4]" :style="{ background: s.color }" aria-hidden="true"></span>
+                <span>
+                  <span class="font-semibold">{{ s.name }}</span>
+                  <span v-if="s.note" class="text-[#D6C9F0]"> · {{ s.note }}</span>
+                </span>
+              </li>
+            </ul>
           </div>
         </div>
       </section>
