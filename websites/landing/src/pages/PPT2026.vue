@@ -670,6 +670,7 @@ onUnmounted(() => {
             <a href="https://4seas.xyz/coliving" target="_blank" rel="noopener noreferrer" class="hero-btn hero-btn-coliving"><i class="fa-solid fa-house text-[10px]"></i> Co-living</a>
             <RouterLink to="/nomad-market" class="hero-btn hero-btn-market"><i class="fa-solid fa-store text-[10px]"></i> Nomad Market</RouterLink>
             <a href="https://chiangmai.devfolio.co/overview" target="_blank" rel="noopener noreferrer" class="hero-btn hero-btn-hackathon"><i class="fa-solid fa-code text-[10px]"></i> Hackathon</a>
+            <RouterLink to="/hackathon/venue" class="hero-btn hero-btn-venue"><i class="fa-solid fa-map-location-dot text-[10px]"></i> Venue Map</RouterLink>
             <RouterLink to="/participate" class="hero-btn hero-btn-participate">Participate →</RouterLink>
           </div>
         </div>
@@ -1183,6 +1184,12 @@ onUnmounted(() => {
 }
 .hero-btn-hackathon:hover {
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 6px 16px -6px #f0a030aa;
+}
+.hero-btn-venue {
+  background-image: linear-gradient(110deg, #3f8fd9 0%, #4a6fd0 50%, #7632c8 100%);
+}
+.hero-btn-venue:hover {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 6px 16px -6px #4a6fd0aa;
 }
 .hero-btn-participate {
   background-image: linear-gradient(110deg, #9b5ce0 0%, #7632c8 50%, #c8366b 100%);
